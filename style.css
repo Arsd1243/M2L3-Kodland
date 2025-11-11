@@ -1,0 +1,36 @@
+body {
+    font-family: Arial,  sans-serif; /* Familia de fuentes */
+    font-size: 11px; /* El tamaño de la fuente principal en el tag <p></p> */
+    background-color: #5988ff; /* El color del fondo de la página web */
+    color: #D6FF6B; /* El color del texto*/ 
+    
+}
+h1 {
+    color: #FD98FB; /* El color de la cabecera */
+    font-size: 24px; /* El tamaño de la fuente de la cabecera */
+    text-decoration-color: #FFFFFF;
+    font-family: Georgia, serif; /* La familia tipográfica utilizada en la cabecera */
+}
+img {
+    width: 1230px;
+}
+
+h1:hover  {
+  animation: color-change 3s infinite;
+}
+@keyframes color-change {
+  0%   { color: rgb(19, 32, 224); }
+  25%  { color: rgb(0, 255, 42); }
+  75% { color: rgb(255, 255, 255); }
+  100%   { color: rgb(19, 32, 224); }
+}
+
+h2:hover  {
+  animation: color-change 3s infinite;
+}
+@keyframes color-change {
+  0%  { color: rgb(0, 255, 42); }
+  25%   { color: rgb(19, 32, 224); }
+  75% { color: rgb(255, 255, 255); }
+  100%  { color: rgb(0, 255, 42); }
+}
